@@ -1,0 +1,9 @@
+- Teardown before Running Experiment
+- Check for Clean State
+- Performance Measurements on Servers and Clients
+- Auto Detect Bottlenecks
+- Better Storage of Data (Database)
+- Better Visualization of Data
+- Run Experiments on Different Testbeds
+- Support Multiple Distributed Systems
+- Support Access by Different Users while Maintaining Privacy and Security
