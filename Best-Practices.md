@@ -1,0 +1,1 @@
+- Always use a variable to represent the project's path to always ensure correct operation.
