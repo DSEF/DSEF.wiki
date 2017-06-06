@@ -1,3 +1,4 @@
 - Always use a variable to represent the project's path to always ensure correct operation.
 - Have all binaries accessible to all machine's running the distributed system using any method such as a shared file system.
 - Measure all the overhead of all resources while matching throughput between different distributed systems.
+- Make sure you are connecting to the other machines using the internal network instead of the external network (internet).
