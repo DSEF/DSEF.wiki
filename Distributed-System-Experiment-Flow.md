@@ -1,4 +1,3 @@
-Welcome to the DSEF wiki!
 ## Pre-Experiment Setup
 - Setup all experiment parameters for specific distributed system
 ## Experiment Setup
