@@ -1,0 +1,2 @@
+- DSEF is not locked into a single testbed allowing for more portability between different testbeds.
+- Support multiple testbeds.
